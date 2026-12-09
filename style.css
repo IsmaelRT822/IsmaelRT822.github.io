@@ -60,6 +60,9 @@ footer h2{font-size: 30px; margin-bottom: 10px;}
     background: #0056b3;
     transform: scale(1.05);
 }
+.github, .whatsapp, .linkedin:hover{
+    color: red;
+}
 .copyright{color:#aaa; font-size: 13px; margin-top: 30px;}
 @media(max-width:700px){
     .hero h1{font-size:28px;}
