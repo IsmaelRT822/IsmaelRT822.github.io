@@ -61,7 +61,7 @@ footer h2{font-size: 30px; margin-bottom: 10px;}
     transform: scale(1.05);
 }
 .github:hover, .whatsapp:hover, .linkedin:hover{
-    color: #red;
+    color: red;
 }
 .copyright{color:#aaa; font-size: 13px; margin-top: 30px;}
 @media(max-width:700px){
