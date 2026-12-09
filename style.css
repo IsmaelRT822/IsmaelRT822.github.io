@@ -54,6 +54,7 @@ footer h2{font-size: 30px; margin-bottom: 10px;}
 }
 .btn-bleu:hover{
     background: #1eb856;
+    transform: scale(1.05);
 }
 .btn-blanc:hover{
     background: #0056b3;
