@@ -52,7 +52,7 @@ footer h2{font-size: 30px; margin-bottom: 10px;}
     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
     cursor: pointer;
 }
-.btn-vert:hover{
+.btn-bleu:hover{
     background: #1eb856;
 }
 .btn-blanc:hover{
